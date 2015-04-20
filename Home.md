@@ -1,1 +1,1 @@
-Welcome to the JSON_DB wiki!
+Welcome to the IceBase wiki!
