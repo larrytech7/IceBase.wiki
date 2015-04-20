@@ -1,6 +1,6 @@
 Welcome to the ICEBASE wiki!
 This wiki has been renamed from the former JSON_DB to ICEBASE, a NoSQL for mobile distributed storage provider.
-This is a NoSQL implementation of a local database for android based systems. It uses the JSON APIs amongst other standard Android APIs. It can be used to setup a quick NoSQL database on android. It has the same advantages as any other NoSQL database. This system's technology is similar to the Couch and MongoDb systems but a much more flexible approach to that. It is easy to setup and to get started.
+This is a NoSQL document based distributed database system android. It uses the JSON APIs amongst other standard Android APIs. It can be used to setup a quick NoSQL database on android. It has the same advantages as any other NoSQL database. This system's technology is similar to the Couch and MongoDb systems but a much more flexible approach to that. It is easy to setup and to get started.
 
 Getting started Guide Installation
 
