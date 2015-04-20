@@ -20,7 +20,7 @@ ArrayList myList= new ArrayList();
 
 To retrieve the data, all you need is to get a reference to your database handler and call get on the object. 
 
- JSON_DB_EXTENDED mDB = new JSON_DB (context , datakey ); 
+ JSON_DB_EXTENDED mDB = new JSON_DB_EXTENDED(context , datakey ); 
  ArrayList mylist =mDB.get();
 
 Here , the 'mylist' object contains a list of all the devices stored in it.
