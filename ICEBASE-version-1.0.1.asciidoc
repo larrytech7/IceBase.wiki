@@ -7,17 +7,22 @@ Getting started Guide Installation
 To use the library in your project , just import the bin/json_db.jar file into your class path. however , you could also add the project as an external Library in eclipse by adding it under the libraries in your project configuration.
 
 Usage just like any other database , one can store and retrieve data. To store data say a set of devices, the following code is used
+<br />
 
-Context context = this ; 
-String datakey = "DEVICES";
-JSON_DB myDb = new JSON_DB(context ,datakey);
-// here you can loop through a set of data and populate an arraylist String[] mdevices = {};
-ArrayList myList= new ArrayList();
-  for(String dev1 : mdevices){ 
-       myList.add(dev1); 
- }
-      myDb.put(mdevices).save(); //this lines saves the data
+<code>
+Context context = this ; <br/>
+String datakey = "DEVICES"; <br/>
+JSON_DB_EXTENDED myDb = new JSON_DB_EXTENDED(context ,datakey); <br/>
+// here you can loop through a set of data and populate an arraylist
+String[] mdevices = {}; <br/>
+ArrayList myList= new ArrayList(); <br/>
+  for(String dev1 : mdevices){  <br/>
+       myList.add(dev1);  <br/>
+ } <br/>
+      myDb.put(mdevices).save(); //this lines saves the data <br/>
+</code>
 
+<br/>
 To retrieve the data, all you need is to get a reference to your database handler and call get on the object. 
 
  JSON_DB_EXTENDED mDB = new JSON_DB_EXTENDED(context , datakey ); 
